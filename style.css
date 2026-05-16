@@ -1,0 +1,21 @@
+.calculator-container{
+    height: 100vh;
+    width: 100vw;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+.calculator{
+    height: 300px;
+    width: 150px;
+    border-radius: 0%;
+}
+.cal-btn{
+    /* border: 1px solid black; */
+    text-align: center;
+    cursor: pointer;
+    border-radius: 10px;
+}
+.cal-btn:hover{
+    background-color: gold;
+}
